@@ -1,3 +1,5 @@
+#collect_imgs.py script
+
 import os
 import cv2
 import time
@@ -8,13 +10,14 @@ IMAGES_PER_CLASS = 400
 
 GESTURES = [
     # Words
-    "HELLO", "SORRY", "THANK YOU", "PLEASE",
+    "HELLO", "SORRY", "THANK YOU", "PLEASE", "MY", "NAME IS", "NAME",  "INDIA", "WOMAN", "MAN",
 
     # Alphabets
-    "A", "B", "C",
+    "A", "B", "T",
 
     # Special Sign
     "STOP"
+
 ]
 
 # ========= CREATE MAIN DATA FOLDER =========

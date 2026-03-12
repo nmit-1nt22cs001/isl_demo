@@ -1,3 +1,5 @@
+#create_dataset.py script
+
 import os
 import pickle
 import cv2
